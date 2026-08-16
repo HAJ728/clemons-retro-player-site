@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Clemons Retro Player</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem;
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    color: #1c1c1e; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8ed; background: #16161a; }
+    a { color: #7fd4a8; }
+    .q { color: #fff; }
+  }
+  a { color: #1a7f4b; }
+  h1 { font-size: 1.9rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.2rem; }
+  .tag { color: #6b6b70; margin-top: 0; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .4rem 0; }
+  .q { font-weight: 600; margin-bottom: .2rem; margin-top: 1.4rem; color: #000; }
+  .q + p { margin-top: 0; }
+  .back { margin-top: 3rem; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>Support</h1>
+<p class="tag">Clemons Retro Player</p>
+
+<h2>Getting help</h2>
+<p>Questions, bug reports and feature requests go to the issue tracker:<br>
+<a href="https://github.com/HAJ728/clemons-retro-player-site/issues">github.com/HAJ728/clemons-retro-player-site/issues</a></p>
+<p>When reporting a problem, it helps to include the app version (shown in the About panel), your macOS or iOS version, and — if a particular tune is involved — which format it is.</p>
+
+<h2>Supported formats</h2>
+<ul>
+  <li><strong>Tracker modules</strong> — MOD, XM, IT, S3M, MTM, STM, MED, OKT, PTM, DBM, DIGI, MDL, FAR and many more.</li>
+  <li><strong>Atari ST</strong> — SNDH (including ICE-packed files) and YM (all variants, including YM-Tracker with digidrums), plus Quartet <code>.4v</code> songs.</li>
+  <li><strong>Commodore 64</strong> — SID.</li>
+  <li><strong>Atari 8-bit</strong> — SAP.</li>
+  <li><strong>Ordinary audio</strong> — MP3, WAV, AIFF, M4A, FLAC.</li>
+</ul>
+
+<h2>Common questions</h2>
+
+<p class="q">How do I open music?</p>
+<p>Use Open in the app, drag files or a folder onto the window, or double-click a module in Finder or the Files app. On iOS you can also copy files into the app through the Files app.</p>
+
+<p class="q">Why can't the app see my music folder on its own?</p>
+<p>The app is sandboxed and can only read files you explicitly hand it. This is deliberate — it needs no broad access to your disk in order to play a tune. Once you have opened a file it is remembered in your playlist across launches.</p>
+
+<p class="q">My Quartet song sounds wrong or won't load.</p>
+<p>Quartet songs need their instrument set. Keep the <code>.4v</code> file together with the <code>.set</code> file it belongs to — often a shared <code>SMP.set</code> for a whole folder of songs.</p>
+
+<p class="q">Does the app play in the background?</p>
+<p>Yes on iOS. Playback continues when the screen is off.</p>
+
+<p class="q">Does it need an internet connection?</p>
+<p>No. The app has no networking code at all and works entirely offline.</p>
+
+<h2>Privacy</h2>
+<p>The app collects nothing and transmits nothing. See the <a href="privacy.html">privacy policy</a>.</p>
+
+<h2>Credits</h2>
+<p>The app builds on several open-source decoders — libopenmpt, AtariAudio, Musashi, StSound, jsSID and zingzong. Full copyright and licence texts are in the app's Open Source Credits window.</p>
+
+<p class="back"><a href="./">← Clemons Retro Player</a></p>
+</body>
+</html>
