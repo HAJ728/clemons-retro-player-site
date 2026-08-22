@@ -1,8 +1,8 @@
 # Clemons Retro Player — website
 
 The support and privacy pages for **Clemons Retro Player**, a music player for
-the chiptune and tracker formats of the Amiga, Atari ST, Commodore 64 and
-Atari 8-bit era.
+the chiptune and tracker formats of the Amiga, PC, Atari ST, Commodore 64
+and Atari 8-bit era.
 
 - [Support](https://haj728.github.io/clemons-retro-player-site/support.html)
 - [Privacy Policy](https://haj728.github.io/clemons-retro-player-site/privacy.html)
